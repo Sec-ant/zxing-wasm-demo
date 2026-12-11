@@ -219,8 +219,8 @@ importers:
         specifier: ^3.7.1
         version: 3.7.1
       zxing-wasm:
-        specifier: 3.1.8
-        version: 3.1.8(@types/emscripten@1.41.6)
+        specifier: 3.1.9
+        version: 3.1.9(@types/emscripten@1.41.6)
     devDependencies:
       '@axe-core/playwright':
         specifier: ^4.14.1
@@ -2622,10 +2622,10 @@ packages:
     resolution: {integrity: sha512-4UEqdc2RYGHZc7Doyqkrqiln3p9X2DZVxaGbwhn2pi7MrRagKaOcIKe8L3OxYcbhXLgLFUS3zAYuQjKBQgmuNg==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
-  zxing-wasm@3.1.8:
-    resolution: {integrity: sha512-FpxLK7/lfZrlnmqoRUZd+4qpVlYabsuPx6tRxzN7V/E9IwijQ1dOJSlJGHoA2Yc62hkdvzDD8+qjRPGUx+5j+g==}
+  zxing-wasm@3.1.9:
+    resolution: {integrity: sha512-JcAPYEebzxAg739eg3d3x9CQEFFDL/kjeFExjAT976w2ULqdOz5spxSZhi+QC/Ge8vF6Q8jGHhNsjGtoNSeu/Q==}
     peerDependencies:
-      '@types/emscripten': '>=1.39.6'
+      '@types/emscripten': '>=1.39.11'
 
 snapshots:
 
@@ -5095,6 +5095,6 @@ snapshots:
       y18n: 5.0.8
       yargs-parser: 22.0.0
 
-  zxing-wasm@3.1.8(@types/emscripten@1.41.6):
+  zxing-wasm@3.1.9(@types/emscripten@1.41.6):
     dependencies:
       '@types/emscripten': 1.41.6
